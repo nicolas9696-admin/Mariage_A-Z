@@ -87,6 +87,6 @@ window.MARIAGE = {
   contactTexte: "Une surprise, un discours ou un coup de main à organiser ? Nos maîtres de cérémonie sont là pour vous :",
   maitresCeremonie: [
     { nom: "Aliya Hurlimann", tel: "+41 79 935 41 49" },
-    { nom: "Allya Monnat",   tel: "+41 77 495 26 85" }
+    { nom: "Allya Moinat",   tel: "+41 77 495 26 85" }
   ]
 };
